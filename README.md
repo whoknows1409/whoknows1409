@@ -1,8 +1,11 @@
 <p><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/hero-narrow-dark.svg">
-  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 1011px)" srcset="assets/hero-narrow-light.svg">
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 1011px)" srcset="assets/blank.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-wide-dark.svg">
   <img alt="Omkar Bhoir. I build complete products, and the checks that keep them honest. Software engineering, AI/ML and systems, based in Mumbai, India. A map shows the six projects below across interface, backend, data, AI/ML, systems and testing." src="assets/hero-wide-light.svg" width="100%">
+</picture><picture>
+  <source media="(min-width: 601px) and (max-width: 767px), (min-width: 1012px)" srcset="assets/blank.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-narrow-dark.svg">
+  <img alt="" src="assets/hero-narrow-light.svg" width="100%">
 </picture></p>
 
 I take ideas all the way to products people can use, then check them instead of hoping they work. My work runs from a deployed finance platform to a Linux kernel driver.
@@ -16,10 +19,13 @@ I take ideas all the way to products people can use, then check them instead of 
 **Spending, markets and practice trading in one app.**
 
 <p><a href="https://finsync-w6ce.onrender.com"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/finsync-m-dark.webp">
-  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 1011px)" srcset="assets/finsync-m-light.webp">
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 1011px)" srcset="assets/blank.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/finsync-dark.webp">
   <img alt="FinSync screens: paper-trading holdings with live NSE prices and profit and loss, a one-month TCS price chart, and the dashboard's financial summary." src="assets/finsync-light.webp" width="100%">
+</picture><picture>
+  <source media="(min-width: 601px) and (max-width: 767px), (min-width: 1012px)" srcset="assets/blank.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/finsync-m-dark.webp">
+  <img alt="" src="assets/finsync-m-light.webp" width="100%">
 </picture></a></p>
 
 A deployed finance platform with budgets, goals, live NSE data, a ₹10,000 paper-trading account and a Gemini assistant.
@@ -48,10 +54,13 @@ A deployed finance platform with budgets, goals, live NSE data, a ₹10,000 pape
 **Live cricket, explained for the friend on the couch.**
 
 <p><a href="https://kya-hua-alpha.vercel.app"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/kyahua-m-dark.webp">
-  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 1011px)" srcset="assets/kyahua-m-light.webp">
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 1011px)" srcset="assets/blank.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/kyahua-dark.webp">
   <img alt="Kya Hua? screens: choosing a language, the live scoreboard with India's chance of winning, a big moment explained in Hindi, and the full-time result." src="assets/kyahua-light.webp" width="100%">
+</picture><picture>
+  <source media="(min-width: 601px) and (max-width: 767px), (min-width: 1012px)" srcset="assets/blank.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kyahua-m-dark.webp">
+  <img alt="" src="assets/kyahua-m-light.webp" width="100%">
 </picture></a></p>
 
 Tells the occasional fan what just happened and why it matters, in English, Hindi, Marathi or Hinglish.
