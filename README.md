@@ -8,7 +8,7 @@
   <img alt="" src="assets/hero-narrow-light.svg" width="100%">
 </picture></p>
 
-I take ideas all the way to products people can use, then check them instead of hoping they work. My work runs from a deployed finance platform to a Linux kernel driver.
+I take ideas all the way to products people can use, then check them instead of hoping they work. My work runs from a deployed finance platform to customer analytics and distributed systems.
 
 <br>
 
@@ -83,13 +83,13 @@ LLM evals for jailbreaks, data leaks and prompt injection, with a CI gate that f
 
 `pytest` `DeepEval` `Playwright` · [Source](https://github.com/whoknows1409/finsync-qa-suite)
 
-### `04` vaccel
+### `04` Customer Segmentation
 
-**A GPU driver's resource manager, as a Linux kernel module.**
+**Which customers drive the business, and which are slipping away.**
 
-Buddy allocator, job scheduler, fences and `mmap`, tested in QEMU under KASAN and lockdep.
+RFM scoring and cohort retention in SQL on a year of real online-retail orders, with K-Means clusters checked against the rule-based segments. 16% of customers bring in 64% of revenue.
 
-`C` `C++17` `Linux kernel` · [Source](https://github.com/whoknows1409/vaccel)
+`SQL` `DuckDB` `pandas` `scikit-learn` · [Source](https://github.com/whoknows1409/customer-segmentation-rfm)
 
 ### `05` SPAZE
 
@@ -117,13 +117,13 @@ WebSocket bidding across Java RMI nodes, with Lamport clocks, leader election an
 
 **Backend** · Express, FastAPI, Spring Boot, WebSockets &nbsp;`01` `02` `03` `05` `06`
 
-**Data** · MongoDB, PostgreSQL, Redis, SQLite &nbsp;`01` `02` `03` `05` `06`
+**Data** · MongoDB, PostgreSQL, Redis, SQLite, DuckDB, pandas &nbsp;`01` `02` `03` `04` `05` `06`
 
-**AI / ML** · Gemini API, LLM evaluation, scikit-learn &nbsp;`01` `02` `03`
+**AI / ML** · Gemini API, LLM evaluation, scikit-learn &nbsp;`01` `02` `03` `04`
 
-**Systems** · Linux kernel, Java RMI, ESP32, Docker &nbsp;`04` `05` `06`
+**Systems** · Linux, ESP32 and BLE, Java RMI, Docker &nbsp;`05` `06`
 
-**Testing** · Jest, pytest, Playwright, DeepEval, CI &nbsp;`01` `02` `03` `04` `05`
+**Testing** · Jest, pytest, Playwright, DeepEval, CI &nbsp;`01` `02` `03` `05`
 
 <sub>Languages: TypeScript, Python, Java, C, C++, SQL</sub>
 

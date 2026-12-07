@@ -37,7 +37,7 @@ PROJECTS = [
     ("01", [0, 1, 2, 3, 5]),  # FinSync
     ("02", [0, 1, 2, 3, 5]),  # Kya Hua?
     ("03", [1, 2, 3, 5]),     # FinSync QA Suite
-    ("04", [4, 5]),           # vaccel
+    ("04", [2, 3]),           # customer-segmentation-rfm
     ("05", [0, 1, 2, 4, 5]),  # SPAZE
     ("06", [0, 1, 2, 4]),     # Auctra
 ]
@@ -190,7 +190,7 @@ def build(layout, theme, faces):
     desc = (
         "Software engineering, AI/ML and systems. Based in Mumbai, India. "
         "A map shows six projects across the stack: FinSync and Kya Hua? span interface, backend, data, AI/ML "
-        "and testing; FinSync QA Suite spans backend, data, AI/ML and testing; vaccel spans systems and testing; "
+        "and testing; FinSync QA Suite spans backend, data, AI/ML and testing; Customer Segmentation spans data and AI/ML; "
         "SPAZE spans interface, backend, data, systems and testing; Auctra spans interface, backend, data and systems."
     )
     style = """<style>
