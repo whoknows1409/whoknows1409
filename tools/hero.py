@@ -42,6 +42,9 @@ PROJECTS = [
     ("06", [0, 1, 2, 4]),     # Auctra
 ]
 FLAGSHIP = 0
+# Off: browsers do not pass prefers-reduced-motion into SVGs shown through
+# <img>, so the draw-in could not respect that setting on GitHub.
+ANIMATE = False
 
 THEMES = {
     "light": dict(bg="#f6f1e9", line="#e0d6c6", ink="#1c1917", muted="#655c51",
@@ -190,17 +193,18 @@ def build(layout, theme, faces):
         "and testing; FinSync QA Suite spans backend, data, AI/ML and testing; vaccel spans systems and testing; "
         "SPAZE spans interface, backend, data, systems and testing; Auctra spans interface, backend, data and systems."
     )
+    style = """<style>
+.trace{stroke-dasharray:1;animation:draw .9s cubic-bezier(.3,.7,.2,1) backwards}
+.node{transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.3,1.4,.5,1) backwards}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.trace,.node{animation:none}}
+</style>
+""" if ANIMATE else ""
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t d">
 <title id="t">{title}</title>
 <desc id="d">{desc}</desc>
-<style>
-.trace{{stroke-dasharray:1;animation:draw .9s cubic-bezier(.3,.7,.2,1) backwards}}
-.node{{transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.3,1.4,.5,1) backwards}}
-@keyframes draw{{from{{stroke-dashoffset:1}}to{{stroke-dashoffset:0}}}}
-@keyframes pop{{from{{opacity:0;transform:scale(.2)}}to{{opacity:1;transform:scale(1)}}}}
-@media (prefers-reduced-motion:reduce){{.trace,.node{{animation:none}}}}
-</style>
-<defs>
+{style}<defs>
 <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".9" fill="{c["dot"]}"/></pattern>
 <linearGradient id="g" {fade_dir}><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff"/></linearGradient>
 <radialGradient id="glow"><stop offset="0" stop-color="{c["accent"]}" stop-opacity="{c["glow"]}"/><stop offset="1" stop-color="{c["accent"]}" stop-opacity="0"/></radialGradient>

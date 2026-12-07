@@ -1,13 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 580" width="480" height="580" role="img" aria-labelledby="t d">
 <title id="t">Omkar Bhoir: I build complete products, and the checks that keep them honest.</title>
 <desc id="d">Software engineering, AI/ML and systems. Based in Mumbai, India. A map shows six projects across the stack: FinSync and Kya Hua? span interface, backend, data, AI/ML and testing; FinSync QA Suite spans backend, data, AI/ML and testing; vaccel spans systems and testing; SPAZE spans interface, backend, data, systems and testing; Auctra spans interface, backend, data and systems.</desc>
-<style>
-.trace{stroke-dasharray:1;animation:draw .9s cubic-bezier(.3,.7,.2,1) backwards}
-.node{transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.3,1.4,.5,1) backwards}
-@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
-@media (prefers-reduced-motion:reduce){.trace,.node{animation:none}}
-</style>
 <defs>
 <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".9" fill="#cbbca5"/></pattern>
 <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff"/></linearGradient>
