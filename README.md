@@ -36,7 +36,7 @@ A deployed finance platform with budgets, goals, live NSE data, a ₹10,000 pape
 
 `Next.js` `Express` `MongoDB` `Gemini API` `Jest`
 
-**[Open the live app ↗](https://finsync-w6ce.onrender.com)** · [Source](https://github.com/whoknows1409/FinSync) · [Test&nbsp;suite&nbsp;↓](#03-finsync-qa-suite)<br><sub>Free hosting: the first visit can take a minute.</sub>
+**[Open the live app ↗](https://finsync-w6ce.onrender.com)** · [Source](https://github.com/whoknows1409/FinSync) · [Test&nbsp;suite&nbsp;↓](#user-content-03-finsync-qa-suite)<br><sub>Free hosting: the first visit can take a minute.</sub>
 
 <details>
 <summary>Architecture</summary>
